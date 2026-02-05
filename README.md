@@ -86,18 +86,20 @@ date | cut --delimiter " " --fields 1 | cat >> date.txt
 date | tee fulldate.txt | cut --delimiter " " --field 1
 ```
 # XARGS
-> Xargs is for passing stdout as command line args
+### Xargs is for passing stdout as command line args
 
 > commands with xargs can still have their own arguments
 
 > for example :
+
 ```
 date | xargs echo 
 filesToDelete.txt | xargs rm
 ```
 # Aliases
-> You can create command aliases with a .bash_aliases file
+### You can create command aliases with a .bash_aliases file
  
+> [!NOTE]
 > Here is a example of getdate 
 
 ```
@@ -119,7 +121,7 @@ cd ..
 
 ```
 ## WildCards 
-> * wildcard matches any text or number 
+### * wildcard matches any text or number 
 
 > for example if i want all directory contents listed i use `ls *`
 
@@ -129,16 +131,22 @@ ls  D*
 ls *.txt
 
 ```
+> [!TIP] 
 > ? wildcard works same as *  with specified Length.
 
+> [!TIP]
 > `ls ??.txt` shows all .txt files that have 2 word name.
 
+> [!TIP]
 > [] wildcard only matches specified char-numbers in brakets.
 
+> [!TIP]
 > `ls file[0-9].txt` shows files with file1.txt pattern.
 
+> [!TIP]
 > `ls file[A-Z].txt` shows files like fileA.txt.
 
+> [!IMPORTANT]
 > more advanced examples:
 
 ```
@@ -157,7 +165,7 @@ ls [0-9][A-Z].txt
 
 > ` touch newfile.txt`
 ## Creating files folders with Brace Expansion 
-> lets you create multipe file - directory at the same time 
+### lets you create multipe file - directory at the same time 
 
 > ` mkdir {jan,feb,mar,apr,may,jun,jul,aug,sep,oct,nov,dec}_{2017..2026}`
 
